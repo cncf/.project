@@ -59,12 +59,12 @@ committees:
             start: 2026-05-12
             end: 2028-05-12
           - github: chira001
-            liaison: [tag-infrastructure, tag-workloads-foundation]
+            liaison: [tag-infrastructure, tag-workloads-foundation, tcg-platform-engineering]
             elected_by: TOC
             start: 2025-03-04
             end: 2027-03-04
           - github: brandtkeller
-            liaison: [tag-infrastructure]
+            liaison: [tag-infrastructure, tcg-platform-engineering]
             elected_by: TOC
             start: 2026-05-12
             end: 2028-05-12
@@ -74,7 +74,7 @@ committees:
             start: 2025-03-04
             end: 2027-03-04
           - github: kfaseela
-            liaison: [tag-infrastructure, tag-operational-resilience]
+            liaison: [tag-infrastructure, tag-operational-resilience, tcg-environmental-sustainability]
             elected_by: Governing Board
             start: 2025-03-04
             end: 2027-03-04
@@ -96,16 +96,17 @@ committees:
             end: 2027-03-04
           - github: kevin-wangzefeng
             role: vice-chair
+            liaison: [tcg-artificial-intelligence, tcg-environmental-sustainability]
             elected_by: Governing Board
             start: 2026-05-12
             end: 2028-05-12
           - github: mfahlandt
-            liaison: [tag-operational-resilience, tag-security-and-compliance]
+            liaison: [tag-operational-resilience, tag-security-and-compliance, tcg-software-supply-chain-security]
             elected_by: Governing Board
             start: 2026-05-12
             end: 2028-05-12
           - github: salaboy
-            liaison: [tag-developer-experience, tag-operational-resilience]
+            liaison: [tag-developer-experience, tag-operational-resilience, tcg-artificial-intelligence]
             elected_by: Non-sandbox project maintainers
             start: 2026-05-12
             end: 2028-05-12
@@ -520,6 +521,117 @@ committees:
             elected_by: TOC
             start: 2026-07-05
             end: 2027-07-05
+  - id: tcg-artificial-intelligence
+    name: TCG Artificial Intelligence
+    type: tcg
+    url: "https://ocgroups.dev/cncf/group/6auhr3u"
+    teams:
+      - name: organizers
+        members:
+          - github: arun-gupta
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: kurktchiev
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: joshhalley
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: julioc-p
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: ronaldpetty
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+  - id: tcg-environmental-sustainability
+    name: TCG Environmental Sustainability
+    type: tcg
+    url: "https://ocgroups.dev/cncf/group/env"
+    teams:
+      - name: organizers
+        members:
+          - github: saiyam1814
+            elected_by: TOC
+            start: 2026-04-18
+            end: 2028-04-18
+          - github: nikimanoledaki
+            elected_by: TOC
+            start: 2026-04-18
+            end: 2028-04-18
+          - github: vallss
+            elected_by: TCG organizers
+            start: 2026-05-26
+            end: 2028-05-26
+          - github: didiViking
+            elected_by: TCG organizers
+            start: 2026-10-26
+            end: 2028-10-26
+  - id: tcg-platform-engineering
+    name: TCG Platform Engineering
+    type: tcg
+    url: "https://ocgroups.dev/cncf/group/platform-engineering-technical-community-group"
+    teams:
+      - name: organizers
+        members:
+          - github: techmaharaj
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: krumware
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: humblec
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: k8tgreenley
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: ChrisPlank
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+  - id: tcg-software-supply-chain-security
+    name: TCG Software Supply Chain Security
+    type: tcg
+    url: "https://contribute.cncf.io/community/tcgs/software-supply-chain-security/"
+    teams:
+      - name: organizers
+        members:
+          - github: ketanjani21
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: mnm678
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+          - github: yashpimple
+            elected_by: TOC
+            start: 2025-09-08
+            end: 2027-09-08
+  - id: tcg-students
+    name: TCG Students
+    type: tcg
+    url: "https://ocgroups.dev/cncf/group/jardpcf"
+    teams:
+      - name: organizers
+        members:
+          - github: Cali0707
+            elected_by: TOC
+            start: 2026-07-02
+            end: 2028-07-02
+          - github: EmilyXinyi
+            elected_by: TOC
+            start: 2026-07-02
+            end: 2028-07-02
   - id: end-user-tab
     name: End User Technical Advisory Board
     type: board
